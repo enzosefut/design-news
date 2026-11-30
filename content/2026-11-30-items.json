@@ -256,7 +256,16 @@
     "estrids-realm-off16": "https://f810ae3f76d2f6b08e6ebbacf44c6f29-12414.sites.k-hosting.co.uk/omse/media/pages/work/estrid/8f21066096-1758723455/omse_estridsrealm_wine.jpg",
     "estrids-realm-off17": "https://f810ae3f76d2f6b08e6ebbacf44c6f29-12414.sites.k-hosting.co.uk/omse/media/pages/work/estrid/dcc6c64979-1758722957/omse_estridsrealm_lighters.jpg",
     "estrids-realm-off18": "https://f810ae3f76d2f6b08e6ebbacf44c6f29-12414.sites.k-hosting.co.uk/omse/media/pages/work/estrid/6c76f4cae4-1758724081/omse_estridsrealm_postcards.jpg",
-    "estrids-realm-off19": "https://f810ae3f76d2f6b08e6ebbacf44c6f29-12414.sites.k-hosting.co.uk/omse/media/pages/work/estrid/4c5f528fda-1758722920/omse_estridsrealm_sticker6.jpg"
+    "estrids-realm-off19": "https://f810ae3f76d2f6b08e6ebbacf44c6f29-12414.sites.k-hosting.co.uk/omse/media/pages/work/estrid/4c5f528fda-1758722920/omse_estridsrealm_sticker6.jpg",
+    "ming-image-02-demo-card": "https://pbs.twimg.com/news_img/2126077012918071296/yu1LZvOs?format=jpg&name=orig",
+    "ming-image-02-m1-first": "https://pbs.twimg.com/media/HYIGMX5W0AA45YB.jpg?name=orig",
+    "ming-image-02-m1-first-single": "https://pbs.twimg.com/media/HYHx0BYWMAA7sEo.jpg?name=orig",
+    "ming-image-02-vs-official-1": "https://pbs.twimg.com/media/HYGjMNLXoAA01SA.jpg?name=orig",
+    "ming-image-02-vs-official-2": "https://pbs.twimg.com/media/HYGjMNMWMAAiOqB.jpg?name=orig",
+    "ming-image-02-vs-official-3": "https://pbs.twimg.com/media/HYGjMNMWwAEfECY.jpg?name=orig",
+    "ming-image-02-vs-official-4": "https://pbs.twimg.com/media/HYGjMNUWIAAKpJ7.jpg?name=orig",
+    "ming-image-02-db-announce": "https://www.diffusionbear.com/assets/052_annonce.webp",
+    "ming-image-02-mlx-compare": "https://huggingface.co/amarck/Ming-Image-0.2-Design-MLX/resolve/main/assets/comparison_long_1024.jpg"
   },
   "items": [
     {
@@ -339,6 +348,15 @@
       "cardAspect": "16/9",
       "preferStillHero": true,
       "deck": "视觉完全按夜店来，画面里不出现刀片；粉银黑胶请柬和荧光笔条把驻场当成俱乐部物料。"
+    },
+    {
+      "id": "ming-image-02-demo-mlx",
+      "category": "ai",
+      "title": "Ming-Image-0.2-Design 上线官方浏览器 Demo，并出现可在 16 GB Mac 上跑的实验性 MLX 路径",
+      "author": "Ant Ling、社区",
+      "cardAspect": "16/9",
+      "coverKey": "ming-image-02-m1-first",
+      "deck": "周五验证配置仍是 80 GiB CUDA。11 月 27 日下午官方上线可在浏览器试的 Hugging Face Demo；社区给出 MLX 移植，并在 16 GB M1 上跑通实验性 4-bit 路径，官方随后致谢。"
     }
   ]
 }
