@@ -186,6 +186,15 @@
       "coverKey": "young-barbican-hero",
       "preferStillHero": true,
       "deck": "白块字从带刺的气泡里炸出来，像旧式清仓海报；主片把 Barbican 的建筑当成乐器来录。"
+    },
+    {
+      "id": "figma-enterprise-workspace-skills",
+      "category": "ai",
+      "title": "Figma Enterprise 可将 FigJam、Slides、Make 模板和 Skills 发布到 workspace",
+      "author": "Figma",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "11 月 30 日起，Enterprise 可以把模板和自定义 Skills 发到 workspace，而不只是 team 或整个 organization。"
     }
   ]
 }

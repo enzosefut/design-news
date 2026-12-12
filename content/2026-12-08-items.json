@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-08",
+  "featured": "st-pauls-cathedral",
+  "extras": {
+    "st-pauls-cathedral-hero": "https://pentagram-production.imgix.net/1bbc61d5-e2db-499e-a190-b583021fd193/DL_StPaulsCathedral_Cover.jpg?auto=compress%2Cformat&crop=entropy&fit=crop&fm=jpg&h=470&q=80&rect=137%2C0%2C2702%2C1688&w=900&s=9631c0c865ded14afb52d56563f974b9",
+    "st-pauls-cathedral-off1": "https://pentagram-production.imgix.net/f3104e5d-b002-40d0-9478-a777dfc18925/DL_StPaulsCathedral_02c.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C3000%2C1688&w=640&crop=1&fit=crop&h=360&s=b4635d860ed77d33094b15bc67ba9b1a",
+    "st-pauls-cathedral-off2": "https://pentagram-production.imgix.net/1bbc61d5-e2db-499e-a190-b583021fd193/DL_StPaulsCathedral_03.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C3000%2C1688&w=640&crop=1&fit=crop&h=360&s=7ea6f9ddb608cdb89799a50756b40dea",
+    "st-pauls-cathedral-off3": "https://pentagram-production.imgix.net/1bbc61d5-e2db-499e-a190-b583021fd193/DL_StPaulsCathedral_05.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C3000%2C1688&w=640&crop=1&fit=crop&h=360&s=c87aa7d535293e866691e95f56be10bf",
+    "st-pauls-cathedral-off4": "https://pentagram-production.imgix.net/1bbc61d5-e2db-499e-a190-b583021fd193/DL_StPaulsCathedral_06b.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C1480%2C1850&w=640&s=947272eb171a159fd6fe03e3d5eed465",
+    "st-pauls-cathedral-off5": "https://pentagram-production.imgix.net/1bbc61d5-e2db-499e-a190-b583021fd193/DL_StPaulsCathedral_06a.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C1480%2C1850&w=640&s=c637ad6c358ecaea8d267010392fe1d5",
+    "st-pauls-cathedral-off6": "https://pentagram-production.imgix.net/1bbc61d5-e2db-499e-a190-b583021fd193/DL_StPaulsCathedral_09.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C3000%2C1688&w=640&crop=1&fit=crop&h=360&s=f724f671355a39172a2ef81648623f34",
+    "st-pauls-cathedral-off7": "https://pentagram-production.imgix.net/1bbc61d5-e2db-499e-a190-b583021fd193/DL_StPaulsCathedral_10b.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C1480%2C1850&w=640&s=6da277aa5fc6d5ad810e47cffd62f024",
+    "ojala-hero": "https://www.datocms-assets.com/219767/1794298777-wedge_ojala_family.png?auto=format&fit=max&w=1200",
+    "ojala-off1": "https://www.datocms-assets.com/219767/1794298681-wedge-ojala-fruits.png?w=1200",
+    "ojala-off3": "https://www.datocms-assets.com/219767/1793386619-wedge-ojala-type.png?w=1200",
+    "ojala-off4": "https://www.datocms-assets.com/219767/1793386700-wedge-ojala-pack-burrito.png?w=1200",
+    "ojala-off5": "https://www.datocms-assets.com/219767/1793386806-wedge-ojala-chicken-quesadilla.png?w=1200",
+    "ojala-off6": "https://www.datocms-assets.com/219767/1794298851-group-2147230637.png?w=1200",
+    "ojala-off7": "https://www.datocms-assets.com/219767/1794298681-wedge-ojala-type-research.png?w=1200",
+    "utu-hero": "https://yorgo.com/medias/1777542182406_.png",
+    "utu-off1": "https://yorgo.com/medias/M_1744806254833_.jpg",
+    "utu-off2": "https://yorgo.com/medias/B_1744806254833_.jpg",
+    "utu-off3": "https://yorgo.com/medias/M_1781191744647_.jpg",
+    "utu-off4": "https://yorgo.com/medias/B_1781191744647_.jpg",
+    "utu-off5": "https://yorgo.com/medias/M_20240529050505_092A0647_2.jpg",
+    "utu-off6": "https://yorgo.com/medias/B_20240529050505_092A0647_2.jpg",
+    "raylight-3-hero": "https://www.raylight.app/product-design/opengraph-image?6348653a0b4a8934",
+    "raylight-3-off1": "https://www.raylight.app/raylight-glow-footer.webp",
+    "raylight-3-off2": "https://www.raylight.app/opengraph-image?d05e13f7cacc87d5",
+    "openpencil-018-hero": "https://opengraph.githubassets.com/ff1a7211192a075ef8f4e2bff0ce3accb41d5864feea03fc1679458dc45fa5e5/open-pencil/open-pencil/releases/tag/v0.18.0",
+    "openpencil-018-off2": "https://openpencil.dev/social.png"
+  },
+  "items": [
+    {
+      "id": "st-pauls-cathedral",
+      "category": "x",
+      "title": "圣保罗大教堂识别：旧石刻决定新字标，抬高的 S 和 T 取自图书馆里的一本书",
+      "author": "Pentagram",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "和教堂自己的石匠一起试切，确认字能刻进石头；策略只有一句，St Paul's is for everyone。",
+      "tweetId": "2129995605711966329",
+      "featured": true
+    },
+    {
+      "id": "royal-copenhagen",
+      "category": "x",
+      "title": "Royal Copenhagen 识别：王冠和三道波浪收成实心徽章，压进蜡封也不糊",
+      "author": "Kontrapunkt",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "一枚钴蓝色蜡封印在纤维感的奶油色纸上；定制的 Display 取自丹麦工艺美术运动 Skønvirke。",
+      "tweetId": "2129957675857502616"
+    },
+    {
+      "id": "ojala",
+      "category": "x",
+      "title": "Ojalá 包装：正面没有食物照片，靠手绘招牌字和手绘菜品撑住货架",
+      "author": "Wedge",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "瓦哈卡招牌画师手绘每一道菜名；字标最后一个 A 上的锐音符后来压成一条短横。",
+      "tweetId": "2130070712123588669"
+    },
+    {
+      "id": "abc-stefan",
+      "category": "x",
+      "title": "ABC Stefan：Stefan Marx 的手迹做成字体，连着打两个 A 笔画也不一样",
+      "author": "Dinamo",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "每个字母画了四个版本，字体里内置随机切换；Simple、Bubble 和 Bubble Tight 三个子家族。",
+      "tweetId": "2130026472047845418"
+    },
+    {
+      "id": "utu",
+      "category": "x",
+      "title": "Utu 防晒包装：太阳离地平线越远，防晒指数越高",
+      "author": "Yorgo & Co",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "霓虹色和卡通太阳被拿掉，换成加州荞麦花那种偏锈的橙，配沙丘草色的米白。",
+      "tweetId": "2130041104468976004"
+    },
+    {
+      "id": "raylight-3",
+      "coverKey": "raylight-3-hero",
+      "category": "ai",
+      "title": "Raylight 3.0：免费的 HTML/CSS 设计画布，agent 经 MCP 改真实页面，调用不限次数",
+      "author": "Raylight",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "免费的 HTML/CSS 画布，人和 agent 改的是真实页面，MCP 调用不限次数。",
+      "tweetId": "2129945820199796932"
+    },
+    {
+      "id": "openpencil-018",
+      "category": "ai",
+      "title": "OpenPencil v0.18.0：开源、兼容 Figma 的设计编辑器，Claude Code、Codex 可以在画布上带着自己的光标一起设计",
+      "author": "OpenPencil",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "开源、兼容 Figma 的编辑器。v0.18.0 能打开 .fig，也能打开 Figma Slides、Figma Motion 和 Sketch。",
+      "tweetId": "2129685283314778438"
+    }
+  ]
+}

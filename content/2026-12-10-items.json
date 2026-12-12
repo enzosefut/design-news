@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-10",
+  "featured": "surrealscapes",
+  "extras": {},
+  "items": [
+    {
+      "id": "surrealscapes",
+      "category": "x",
+      "title": "SurrealScapes 识别：袋鼠爪花标志，雾面信封上压着植物识别软件式的追踪框",
+      "author": "Mude",
+      "tweetId": "2130766150367887757",
+      "cardAspect": "16/9",
+      "featured": true,
+      "preferStillHero": true,
+      "deck": "brief 里禁用了 sustainability；砂岩、近黑、桉叶绿按 60/30/10 分配，货车上一朵黄色大花把 Surreal 和 Scapes 推到两端。"
+    },
+    {
+      "id": "masani-pizza",
+      "category": "x",
+      "title": "Masani Pizza 识别：沿用 1972 年旧招牌的字体改写店名，酒红配奶油两色",
+      "author": "Saint Urbain",
+      "tweetId": "2130605120979137003",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "Saint Urbain 没有拆掉旧招牌，辨认出原有字体、补齐字母，改写成 Masani Pizza。"
+    },
+    {
+      "id": "norrin",
+      "category": "x",
+      "title": "Norrin 识别：椋鸟群飞式的散落字母铺满青柠色帆布袋，flare serif 排出宣言",
+      "author": "BOND",
+      "tweetId": "2130704084583993430",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "几家科技公司合并成 Norrin，BOND 用一群鸟像一个整体一样转向来回应；字母本身就是图案。"
+    },
+    {
+      "id": "climate-tech-map",
+      "category": "x",
+      "title": "Climate Tech Map：Pentagram 把 2000 多项气候技术排成星图式放射轮盘",
+      "author": "Pentagram",
+      "tweetId": "2130795425317740792",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "六个彩色扇区、24 个 Opportunity Areas，不用层层菜单；同一套结构延伸到折叠海报和时代广场的 Nasdaq 塔楼。"
+    },
+    {
+      "id": "zetafonts-david-carson",
+      "category": "x",
+      "title": "Zetafonts 二十五周年携手 David Carson：极细窄体大写撞上手绘毛笔字母",
+      "author": "Zetafonts",
+      "tweetId": "2130751355316793400",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "「25 Years of Change」样张上，razor 般的窄体无衬线和 Carson 式的毛笔字、飞溅红色数字放在一起。"
+    },
+    {
+      "id": "figma-add-prototyping",
+      "category": "ai",
+      "title": "Figma 新增 Agent Skill：figma-add-prototyping，让 agent 接线原生原型交互",
+      "author": "Figma",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "coding agent 通过 use_figma 和 Interactivity API 创建、修改、删除原生原型交互；旧的 Reactions API 在这个运行时不可用。"
+    },
+    {
+      "id": "figma-agent-glass",
+      "category": "ai",
+      "title": "Figma agent 支持原生玻璃效果",
+      "author": "Figma",
+      "tweetId": "2130761866632937847",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "官方帖只写了这一句。配图是画布总览上的提示词 “make everything glass and make it good”，没有发布说明补充参数。"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-09",
+  "featured": "byron-burgers",
+  "extras": {},
+  "items": [
+    {
+      "id": "byron-burgers",
+      "category": "x",
+      "title": "Byron Burgers 重做识别：哥特黑体字标加一枚单独的 B，黑白之外只留一种标志蓝",
+      "author": "Interstate",
+      "tweetId": "2130343365132616012",
+      "cardAspect": "16/9",
+      "featured": true,
+      "preferStillHero": true,
+      "deck": "七家店曾跑着七套识别；新字标回到英国哥特黑体，店外帆布招上只挂一枚 B。"
+    },
+    {
+      "id": "we-folk",
+      "category": "x",
+      "title": "We Folk 识别：小写 we 直接接上大写 FOLK，定制 K 的两笔弯成一道开口弧",
+      "author": "Manual",
+      "tweetId": "2130403516841595259",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "Manual 让经纪公司的声音退到后面，邮寄页上半是作品格，下半留白只放一个 W F。"
+    },
+    {
+      "id": "estefan-richter",
+      "category": "x",
+      "title": "Estefan Richter 重画交通卡：Suica、Oyster、MetroCard 五张卡扇形叠在一起",
+      "author": "Estefan Richter",
+      "tweetId": "2130432065048867309",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "正在被手机刷卡取代的城市交通卡，被画成一组只靠色块和字标区分的平面图形。"
+    },
+    {
+      "id": "speak-data",
+      "category": "x",
+      "title": "Speak Data 书籍设计：Pentagram 把 17 篇访谈排成手绘图表和墨水手绘",
+      "author": "Pentagram",
+      "tweetId": "2130319351613993138",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "交叉排线的墨水手从正文伸过中缝；浅绿色提示页上，有人划掉 is 写成 ARE。"
+    },
+    {
+      "id": "simon-denny",
+      "category": "x",
+      "title": "Simon Denny 网站：细黑曲线把作品图接到列表条目，二十年档案不用筛选抽屉",
+      "author": "Knoth & Renner",
+      "tweetId": "2130160624407908649",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "1px 发丝线和打字机等宽字排版；曲线两端各有一个圆点，图和行一眼对上。"
+    },
+    {
+      "id": "canva-cora",
+      "category": "ai",
+      "title": "Canva 推出 Cora：一个 agent 贯穿演示、网站、邮件和社媒，产出直接是可编辑的 Canva 设计",
+      "author": "Canva",
+      "tweetId": "2130361856879624651",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "Cora 替换 4 月那版多子 agent 的 Canva AI 助手，直接在 Canva Design Format 里生成，输入想法时会列出创作者模板。",
+      "coverKey": "canva-cora-newsroom"
+    },
+    {
+      "id": "figma-nano-banana-3",
+      "category": "ai",
+      "title": "Figma：Edit image 和 Make image 接入 Nano Banana 3，可在图片里按 hex 改颜色、按字体名改字",
+      "author": "Figma",
+      "tweetId": "2130404448833085563",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "更精确的局部编辑；在图片内调整 hex 颜色和字体；多次修改后仍保持画质。"
+    },
+    {
+      "id": "framer-workspace-skills",
+      "category": "ai",
+      "title": "Framer Workspace Skills：写一次 skill，workspace 里所有项目的 Agent 都能用",
+      "author": "Framer",
+      "tweetId": "2130299615606161917",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "skill 可以始终生效或按需调用，适合品牌规则、设计系统、语气和交接清单；在 Workspace Settings → Skills 管理。"
+    }
+  ]
+}
