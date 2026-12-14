@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-14",
+  "featured": "heisman",
+  "extras": {},
+  "items": [
+    {
+      "id": "heisman",
+      "category": "x",
+      "title": "Heisman 新识别：Sibling Rivalry 把奖杯人物削到只剩剪影，从奖杯底座引出牌匾形状，配深棕皮革与金",
+      "author": "Sibling Rivalry",
+      "tweetId": "2132155839716728891",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "口号 Excellence Moves Us 在 12 月 12 日的颁奖周末亮相；深棕信封用盖着奔跑人物的金色火漆封口。",
+      "featured": true
+    },
+    {
+      "id": "studio-vacarme",
+      "category": "x",
+      "title": "Studio Vacarme：巴黎三人工作室用定制字体和孔版印刷，让严格的网格显得松弛又俏皮",
+      "author": "Studio Vacarme",
+      "tweetId": "2131521740295807367",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "自出版杂志 Nombril 每期围绕一个主题；为 Exercices de Styles 设计展做的识别围绕「视角的多样性」。"
+    },
+    {
+      "id": "era-cotton",
+      "category": "x",
+      "title": "era 识别：Cotton 用五根指尖落在桌面上的五个点做标志，每个合作产品都有自己的手势",
+      "author": "Cotton",
+      "tweetId": "2131791989587013898",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "五个点可聚拢、散开或重组，像手在变换握法；色板取自第四代 iPod Shuffle。"
+    },
+    {
+      "id": "bedow-120ft",
+      "category": "x",
+      "title": "120ft 识别：Bedow 把三个相连的集装箱画成支架，重新排列后正好拼成 120ft 字标",
+      "author": "Bedow",
+      "tweetId": "2131838635255136277",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "120ft 是三只 40 尺集装箱接成的模块化机器人工厂；标语「Made in Here」改写了最常见的贸易标签。"
+    },
+    {
+      "id": "anna-sui-nineties",
+      "category": "x",
+      "title": "《The Nineties x Anna Sui》：Pentagram 的 Abbott Miller 按 90 年代杂志来排，章节用 GRUNGE、BABY DOLL 这样的大标题开场",
+      "author": "Pentagram",
+      "tweetId": "2131963180028932300",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "Rizzoli 出版；黑与薰衣草紫的高光封面，秀场照、拍立得、请柬和布样拼在一起。"
+    },
+    {
+      "id": "phs-smith-diction",
+      "category": "x",
+      "title": "宾夕法尼亚园艺学会识别：Smith & Diction 让三株植物从 PHS 三个字母里长出来，比例取自费城的街道网格",
+      "author": "Smith & Diction",
+      "tweetId": "2132054672382845298",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "学会 1827 年成立，2027 年迎来两百周年；植物插画同时充当各项目的图标。"
+    },
+    {
+      "id": "maowoo",
+      "category": "x",
+      "title": "MAOWOO 猫粮包装：DXD Studio 把汉字「毛兀」画成一张发呆的猫脸，再用猫毛条纹铺满盒子和罐头",
+      "author": "DXD Studio",
+      "tweetId": "2131692284668158256",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "毛兀读作 MAOWOO，听起来像猫叫；多罐装提手借用了面包店的纸盒提篮。"
+    },
+    {
+      "id": "smcc-typeface",
+      "category": "x",
+      "title": "SMCC 定制字体：Pentagram 与 Florian Runge 让拉丁字母微微前倾，好和日文字体 Tazugane Gothic 并排",
+      "author": "Pentagram",
+      "tweetId": "2131768915198181596",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "人文主义笔画带一点前倾，保留书法的流动；分 Headline 与 Text 两种光学尺寸，另有专门的标志字重。"
+    }
+  ]
+}
