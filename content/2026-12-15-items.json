@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-15",
+  "featured": "death-valley-nails",
+  "extras": {},
+  "items": [
+    {
+      "id": "death-valley-nails",
+      "category": "x",
+      "title": "Death Valley Nails 识别：Studio Bookmark 用华丽的 Orna 字标、螺旋蛇标志和晒褪色的沙漠配色，做了一套像咒语书一样的美妆品牌",
+      "author": "Studio Bookmark",
+      "tweetId": "2132417060366066059",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "无毒指甲油品牌，识别覆盖包装、周边、网站与艺术指导；青铜色瓶盖，盒子由 Studio On Fire 活版印刷。",
+      "featured": true
+    },
+    {
+      "id": "graze-studio-nari",
+      "category": "x",
+      "title": "Graze 新识别：Studio NARI 围绕「We think. You eat.」把包装分成思考与吃两半，深浅双色取自每一种口味",
+      "author": "Studio NARI",
+      "tweetId": "2132517336792133995",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "功能信息用技术感等宽字体，标题用柔软圆润的小写字母；几何吉祥物 Sheepy 向最早的 Grazers 致敬。"
+    },
+    {
+      "id": "lululemon-mouthwash",
+      "category": "x",
+      "title": "lululemon 新识别：Mouthwash Studio 用 Aura 生成工具延展品牌表达，系统分成 Core、Seasonal、Iconic 三层",
+      "author": "Mouthwash Studio",
+      "tweetId": "2132536295729827875",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "主题「A New Feeling」；配定制字体、表现不同心理状态的图标和更有热度的色彩。"
+    },
+    {
+      "id": "la-jolla-playhouse",
+      "category": "x",
+      "title": "La Jolla Playhouse 识别：Pentagram 用黑白印章质感的剪影配圣地亚哥的亮色，每张海报只锁定一个焦点",
+      "author": "Pentagram",
+      "tweetId": "2132494452417876294",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "借用孤立、斜向构图和重复三种舞台手法；字体 Area 作为剧院的「本嗓」，另备一组「剧目嗓音」。"
+    },
+    {
+      "id": "social-hub-manual",
+      "category": "x",
+      "title": "The Social Hub 新识别：Manual 用一个 12 边形同时代表钟面的 12 小时和一年 12 个月，定制字体 Hour Font 的斜切呼应钟面刻度",
+      "author": "Manual",
+      "tweetId": "2132401229477052884",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "混合型酒店品牌，在欧洲 8 国有 21 家酒店；钟面形状被当作画框、镂空和打孔，动态里的斜向擦除像秒针。"
+    },
+    {
+      "id": "krehel-interfaces",
+      "category": "x",
+      "title": "Interfaces 设计工程杂志：Jakub Krehel 把 x-height、字距、按钮高度这些规格标注直接叠在网页标题上，再配点阵图标与点阵立体图形",
+      "author": "Jakub Krehel",
+      "tweetId": "2132523093251801537",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "26 秒视频，标注里还显示 oklch 色值；后半段是点阵图标、重复排成纹理的字样和点阵心形。"
+    }
+  ]
+}
