@@ -62,7 +62,30 @@
       ],
       "poster": "2132523093251801537-poster.jpg",
       "video": "2132523093251801537-video.mp4"
+    },
+    "2132604959883767880": {
+      "cover": "figma-make-astra-model-picker.jpg",
+      "images": [
+        "figma-make-astra-model-picker.jpg"
+      ],
+      "poster": null,
+      "video": null
+    },
+    "2132602683765006651": {
+      "cover": "paper-nano-banana-01-refs.jpg",
+      "images": [
+        "paper-nano-banana-01-refs.jpg",
+        "paper-nano-banana-02-variants.jpg",
+        "paper-nano-banana-03-game.jpg",
+        "paper-nano-banana-04-track.jpg",
+        "paper-nano-banana-05-truck.jpg"
+      ],
+      "poster": null,
+      "video": null
     }
   },
-  "extras": {}
+  "extras": {
+    "claude-design-canvas": "claude-design-01-canvas.jpg",
+    "figma-workflow-lab": "figma-workflow-lab-01-existing-flow.png"
+  }
 }

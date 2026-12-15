@@ -63,6 +63,57 @@
       "cardAspect": "16/9",
       "preferStillHero": true,
       "deck": "26 秒视频，标注里还显示 oklch 色值；后半段是点阵图标、重复排成纹理的字样和点阵心形。"
+    },
+    {
+      "id": "claude-design-in-claude",
+      "category": "ai",
+      "title": "Claude Design 并入 Claude：独立站点 12 月 14 日关闭，设计变成一种 artifact",
+      "author": "Anthropic",
+      "tweetId": "2132527775705932024",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "coverKey": "claude-design-canvas",
+      "deck": "在 Claude 应用、Claude Code 和 Duet 里输入 /design 就能开始设计；旧项目可以在 Artifacts 页面迁移或下载。"
+    },
+    {
+      "id": "figma-workflow-lab-mcp",
+      "category": "ai",
+      "title": "Figma Workflow Lab：用 MCP 把现有代码里的页面搬进 Figma，改完再接成原型和 code layer",
+      "author": "Figma",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "coverKey": "figma-workflow-lab",
+      "deck": "Codex 用 generate_figma_design 抓取现有页面，按画布上的评论改稿，接成原型后交给 Figma agent 做成 code layer。"
+    },
+    {
+      "id": "figma-community-connectors",
+      "category": "ai",
+      "title": "Figma：Community 可以浏览 agent connectors，也可以把 Figma 的出口 IP 加进白名单",
+      "author": "Figma",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "typographic": true,
+      "deck": "connectors 把研究、工单、PR 等上下文带给 agent；按 IP 限制访问的服务可以放行 Figma 的出口 IP，自定义 MCP server 也在其中。"
+    },
+    {
+      "id": "figma-make-framer-astra",
+      "category": "ai",
+      "title": "GPT-6.3 Astra 进入 Figma Make 和 Framer 的 agent",
+      "author": "Figma",
+      "tweetId": "2132604959883767880",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "Figma 说图像更贴合提示词，motion 和交互细节更好，层级和版式更自然；Framer 在 agent 对话的模型选择器里切换。"
+    },
+    {
+      "id": "paper-nano-banana-3",
+      "category": "ai",
+      "title": "Paper 接入 Nano Banana 3：让 agent 在无限画布上调度提示词和参考图",
+      "author": "Paper",
+      "tweetId": "2132602683765006651",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "演示里同一辆车在不同视角和变体中保持一致，概念图生成四视图后在 Blender 里建模，世界概念图推出俯视赛道。"
     }
   ]
 }
