@@ -1,0 +1,40 @@
+{
+  "tweets": {
+    "2132915952471982468": {
+      "cover": "figma-agent-updates-01-video-reference.png",
+      "images": [
+        "figma-agent-updates-01-video-reference.png",
+        "figma-agent-updates-02-comments.jpg",
+        "figma-agent-updates-03-memory.jpg",
+        "figma-agent-updates-04-community-shaders.jpg",
+        "figma-agent-updates-05-model-picker.jpg"
+      ],
+      "poster": null,
+      "video": null
+    },
+    "2132894524083155331": {
+      "cover": "figma-chatgpt-01-design-canvas.jpg",
+      "images": [
+        "figma-chatgpt-01-design-canvas.jpg",
+        "figma-chatgpt-02-spec.jpg",
+        "figma-chatgpt-03-figjam.jpg",
+        "figma-chatgpt-04-slides.jpg"
+      ],
+      "poster": null,
+      "video": null
+    },
+    "2132886764851462572": {
+      "cover": "paper-components-01-code-and-canvas.jpg",
+      "images": [
+        "paper-components-01-code-and-canvas.jpg",
+        "paper-components-02-render.jpg",
+        "paper-components-03-variations.jpg",
+        "paper-components-04-instance.jpg",
+        "paper-components-05-sync-code.jpg"
+      ],
+      "poster": null,
+      "video": null
+    }
+  },
+  "extras": {}
+}

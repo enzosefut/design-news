@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-16",
+  "featured": "figma-agent-december-updates",
+  "extras": {},
+  "items": [
+    {
+      "id": "figma-agent-december-updates",
+      "category": "ai",
+      "title": "Figma agent 12 月更新：Memory、评论里 @Figma、导入第三方 skills 等九项",
+      "author": "Figma",
+      "tweetId": "2132915952471982468",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "agent 按文件记住偏好，评论线程里 @Figma 就能接手反馈；也可以通过 Figma MCP server 把 Codex、Claude Code 里的 skills 导入 Figma。"
+    },
+    {
+      "id": "figma-chatgpt-figjam-specs-slides",
+      "category": "ai",
+      "title": "Figma 插件进入 ChatGPT：FigJam、Specs 和 Slides 也能在对话里打开",
+      "author": "Figma",
+      "tweetId": "2132894524083155331",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "在 ChatGPT 里和团队在 FigJam 上头脑风暴，根据设计和评论生成实施 Spec，再把 FigJam 的讨论做成 Figma Slides 演示。"
+    },
+    {
+      "id": "paper-components",
+      "category": "ai",
+      "title": "Paper 上线 components：用 JSX 描述组件，agent 在代码库和画布之间同步",
+      "author": "Paper",
+      "tweetId": "2132886764851462572",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "组件有 props、slots 和 overrides；agent 可以把代码库里的组件搬进 Paper，改完再写回代码里原来的位置。"
+    }
+  ]
+}
