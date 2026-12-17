@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-17",
+  "featured": "sun-ranch-unison",
+  "extras": {},
+  "items": [
+    {
+      "id": "sun-ranch-unison",
+      "category": "x",
+      "title": "Sun Ranch Byron 酒店重塑：Unison Studio 借老邮票、明信片、护照和复古酒店招牌，为拜伦湾精品酒店做了一套旅行纪念式的识别",
+      "author": "Unison Studio",
+      "tweetId": "2133276000050168173",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "圆形邮戳、椭圆形纪念章和「GETTIN LUCKY POOL SUITE」这样的复古招牌字，配在波纹玻璃、木纹和亚麻色纸面上。",
+      "featured": true
+    },
+    {
+      "id": "space-doctors-collected-works",
+      "category": "x",
+      "title": "Space Doctors 识别：The Collected Works 以声音振动形成的克拉尼图形为原型，做了一套可以自己生成无数变化的品牌系统",
+      "author": "The Collected Works",
+      "tweetId": "2133241045764947978",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "薄荷绿的图形线条铺在深绿底上，衬线标题配简洁的无衬线正文，另有一组取自科学插图的小图标。"
+    },
+    {
+      "id": "gob-walk-a-thought",
+      "category": "x",
+      "title": "Gob 识别与包装：Walk A Thought 把字标简化成三个椭圆，呼应可堆肥耳塞品牌「只留必要之物」的理念，银色标志遇光会变成深蓝",
+      "author": "Walk A Thought",
+      "tweetId": "2133094805190447474",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "字体用 HEX Franklin 和 205TF 的衬线体 Immortel Infra；金属盒上的标志是压印的，靠光线显出轮廓。"
+    },
+    {
+      "id": "sanity-bleed",
+      "category": "x",
+      "title": "Sanity 新识别：Bleed 把一个随手画的涂鸦标志放进操作系统式的严格网格，再用高饱和色彩铺满活动现场和海报",
+      "author": "Bleed",
+      "tweetId": "2133286755185111217",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "围绕「The Content Operating System」定位；黑白半调人像上叠着像界面窗口一样的小字信息。"
+    },
+    {
+      "id": "bhu-velvele",
+      "category": "x",
+      "title": "Bolulu Hasan Usta 重塑：Velvele 从乳制甜点里取色，用 kaymak 黄、kazandibi 棕和牛奶白，把六边形旧标志和略带不规则的字体延展到 40 多款包装",
+      "author": "Velvele",
+      "tweetId": "2133366590083404094",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "土耳其甜点连锁 Bolulu Hasan Usta 在 X 上的账号是 @BHU_Official；沿用多年的 BHU 字母组合，重画进取自安纳托利亚工艺图案的六边形。"
+    },
+    {
+      "id": "exe-bontemps",
+      "category": "x",
+      "title": "Exe 建筑协作团队识别：BonTemps 用一个个代表学科、研究和观察的圆点连成星座，再排成 X 形，动态以「把点连起来」为主线",
+      "author": "BonTemps",
+      "tweetId": "2133140115308552235",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "定位语是「Architectural Project Enhancer」；连线、网格和精准的运动借用了建筑图纸的语言。"
+    },
+    {
+      "id": "euro-banknotes-goppel-toperngpong",
+      "category": "x",
+      "title": "新版欧元纸币：Atelier Goppel-Toperngpong 以「河流与鸟类」为题，把欧洲本土鸟类、水域栖息地和欧洲机构建筑画进六个面额",
+      "author": "Atelier Goppel-Toperngpong",
+      "tweetId": "2133157698317558217",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "欧洲央行 12 月 14 日公布，是 2002 年欧元纸币流通以来的首次重大改版；水彩手稿扫描后叠成最多 80 层的数字拼贴。"
+    },
+    {
+      "id": "pangea-mono-fontwerk",
+      "category": "x",
+      "title": "Pangea Mono 等宽字体：Christoph Koeberlin 为 Fontwerk 把等宽字分成两个视觉尺寸，配可变字重，展示海报用蓝底配荧光黄字",
+      "author": "Christoph Koeberlin / Fontwerk",
+      "tweetId": "2133332119208480849",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "Pangea Mono 字形更密、更有个性，适合大字；Pangea Mono Text 比例更开阔，适合小字号长文。"
+    }
+  ]
+}
