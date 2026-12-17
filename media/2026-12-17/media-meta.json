@@ -94,7 +94,28 @@
       ],
       "poster": null,
       "video": null
+    },
+    "2133283033239396511": {
+      "cover": "figma-guidelines-01-library-list.jpg",
+      "images": [
+        "figma-guidelines-01-library-list.jpg",
+        "figma-guidelines-02-editor.jpg",
+        "figma-guidelines-03-agent-edit.jpg",
+        "figma-guidelines-04-mcp-update.jpg"
+      ],
+      "poster": null,
+      "video": null
+    },
+    "2133275419809829357": {
+      "cover": "figma-mcp-limits-email.jpg",
+      "images": [
+        "figma-mcp-limits-email.jpg"
+      ],
+      "poster": null,
+      "video": null
     }
   },
-  "extras": {}
+  "extras": {
+    "figma-slack-agent": "figma-slack-agent-01-thread.png"
+  }
 }
