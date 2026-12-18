@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-18",
+  "featured": "bodak-card-window",
+  "extras": {},
+  "items": [
+    {
+      "id": "bodak-card-window",
+      "category": "x",
+      "title": "卡片动效拆解：Eduard Bodak 说明小卡片并没有放大，而是两层卡片跟着同一个位置、以不同速度移动，在窗口边缘接成一个动作",
+      "author": "Eduard Bodak",
+      "tweetId": "2133518701315903846",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "每张卡片存在两次，小图列每步移一个项目，大图列每步移整个窗口；窗口里只渲染当前可见的大图，没有被拉糊的缩略图。",
+      "featured": true
+    },
+    {
+      "id": "juno-kontrapunkt",
+      "category": "x",
+      "title": "Juno the Bakery 识别：Kontrapunkt 只在白色纸袋底边盖一枚小小的蓝色孔雀印，再用安静的抽拉盒包装黄油曲奇",
+      "author": "Kontrapunkt",
+      "tweetId": "2133603812619194692",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "纸袋几乎整面留白；抽拉盒外袖只写一行蓝色衬线，抽出内盒时孔雀印从边缘露出来。"
+    },
+    {
+      "id": "duo-kitchen-aupe",
+      "category": "x",
+      "title": "Duo Kitchen 包装：Aupe Design 让粗圆字标绕过盒角，用橙、黄、绿、紫分开餐品，再散上手绘人物",
+      "author": "Aupe Design",
+      "tweetId": "2133650003516174510",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "字标把盒盖和侧面连成一整块图形；手绘人物给圆润字标的块面加上一点幽默。"
+    },
+    {
+      "id": "verified-gw-studios",
+      "category": "x",
+      "title": "Verified 识别：G—W Studios 从检验贵金属的 hallmark 钢印出发，把 V 形对勾围成圆形符号，延展到界面、网站和户外",
+      "author": "G—W Studios",
+      "tweetId": "2133502502322802958",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "围绕「Don't trust. Verify.」，让合规成为值得骄傲的事；符号再发展成模块化容器、图标和带一点玩笑的语气。"
+    },
+    {
+      "id": "sesame-sans-grilli",
+      "category": "x",
+      "title": "Sesame Sans：Grilli Type 从 GT Standard 改出七个字重，细字重负责阅读，重字重更圆、更有弹性",
+      "author": "Grilli Type",
+      "tweetId": "2133619125327122611",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "样张用绿色牌子从 Elmo Light 排到 Slimey Zoe Black；单层 a 对应孩子学写字的方式。"
+    },
+    {
+      "id": "world-architecture-day-mark-brooks",
+      "category": "x",
+      "title": "World Architecture Day 识别：Mark Brooks 用高对比黑白建筑摄影配结构化印刷网格，串起书籍、海报和页面",
+      "author": "Mark Brooks",
+      "tweetId": "2133590247086629115",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "项目页没有文字说明，靠画面推进；动态短循环里的数字和展示字体，与名片、书封上的比例一致。"
+    },
+    {
+      "id": "candela-office-homepage",
+      "category": "x",
+      "title": "Candela Office 首页：一组静物照片竖排在白底正中，横放的银色手机贴着三条红色压纹标签纸，两侧是小号衬线链接",
+      "author": "Candela Office",
+      "tweetId": "2133694588141662294",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "没有厚重顶栏；左下角是带句点的衬线字标「Candela Office.」，右侧有巴塞罗那的实时时钟。"
+    }
+  ]
+}
