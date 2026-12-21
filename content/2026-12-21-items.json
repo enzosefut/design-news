@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-21",
+  "featured": "jhey-genie-funnel",
+  "extras": {},
+  "items": [
+    {
+      "id": "jhey-genie-funnel",
+      "category": "x",
+      "title": "Genie 对话框动效：jhey 对比前后两版，改后的窗口顺着漏斗滑下去，不再被拉成长条",
+      "author": "jhey",
+      "tweetId": "2133909826623181186",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "差别在 WebGL 网格怎么动：改前底部先走、顶部后跟，网格被拉长；改后各行一起下移，并随漏斗收窄。",
+      "featured": true
+    },
+    {
+      "id": "ibm-quantum-fieldio",
+      "category": "x",
+      "title": "IBM Quantum 触屏：FIELD.IO 把量子比特的 0 和 1 做成蓝紫渐变的圆点指针，按访客的回答筛出案例",
+      "author": "FIELD.IO",
+      "tweetId": "2133864893409558603",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "访客填行业、目标和兴趣后，界面从研究库里收成三个案例；结束时扫码，手机上留下看过的案例和一种访客类型。"
+    },
+    {
+      "id": "spellbook-area-17",
+      "category": "x",
+      "title": "Spellbook 识别：AREA 17 用双菱形 Sigil 和 Sharp Type 的 Rotunda 黑体字 Spellbook Scribe，配上工业金属色和一抹通行绿",
+      "author": "AREA 17",
+      "tweetId": "2133955507253903723",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "双菱形可以读成双方达成合意、藏着的沙漏、字母 S，以及黑体字的几何。界面正文用更中性的 Spellbook Sans。"
+    },
+    {
+      "id": "theas-torteria-pontus",
+      "category": "x",
+      "title": "Theas Torteria 包装：Pontus Design Studio 用红色手写字标和彩色曲奇盒，去做一场 1950 年代瑞典咖啡聚会遇上意大利祖母的感觉",
+      "author": "Pontus Design Studio",
+      "tweetId": "2134000780458033536",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "红字 THEAS 配手写体 Torteria；盒面按口味换色，并画上曲奇。"
+    },
+    {
+      "id": "aws-koto-tiles",
+      "category": "x",
+      "title": "AWS 识别：Koto 保留原标志，把原有积木改成盖着黑色图形的彩色方砖，从手机屏幕铺到拉斯维加斯 Sphere",
+      "author": "Koto",
+      "tweetId": "2134690940841517407",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "橙、粉、柠绿、蓝、紫各自占一块方砖，不相混。口号是 there's a builder in everyone。"
+    },
+    {
+      "id": "magma-arillatype",
+      "category": "x",
+      "title": "Magmæ：Arillatype 用「圆里套方」做工业字体，外轮廓圆，内腔收成方角，九个字重从 Air 到 Super",
+      "author": "Arillatype",
+      "tweetId": "2134313829953876165",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "细字重的方形内腔像制图线；粗字重里这些内腔收紧，标题更沉。"
+    },
+    {
+      "id": "march-foods-colorido",
+      "category": "x",
+      "title": "March Foods 识别：Colorido Studios 用一条先直行、再打结、再直行的线做标志，深绿胶带上反复印着这枚荧光绿记号",
+      "author": "Colorido Studios",
+      "tweetId": "2134306589477855553",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "March Foods 替别的品牌生产和包装食品，产线可以按产品和规格重组。横线像一直延伸过每个标志。"
+    },
+    {
+      "id": "spotify-wrapped-2026",
+      "category": "x",
+      "title": "Spotify Wrapped 2026：品牌团队与 Vucko、Rive 把地形等高线和联觉色彩做成黑色颗粒底上发光的轮廓",
+      "author": "Spotify",
+      "tweetId": "2134057519559610818",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "等高线聚成更大的地形，对应许多人各自听歌、又合成一年的共同音乐。"
+    },
+    {
+      "id": "blanes-urigoitia",
+      "category": "x",
+      "title": "Blanes Urigoitia 识别：Buenaventura 不另做标志，让两位创始人的名字在字标里对调顺序，再用等宽字把版面排成图纸",
+      "author": "Buenaventura",
+      "tweetId": "2134349594578616797",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "字标可以是 Blanes Urigoitia，也可以是 Urigoitia Blanes。颜色只在材料本身需要时出现。"
+    },
+    {
+      "id": "design-harder-no-ideas",
+      "category": "x",
+      "title": "Design Harder：No Ideas 把粗黑展示字直接压进亮红色布面，做成一本更像口袋宣言的设计书",
+      "author": "No Ideas",
+      "tweetId": "2134404612694188354",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "Erik Carter 的书由 Book Ideas 出版，5 × 7.75 英寸，副标题是 A Graphic Design Dismantling in VII Acts。"
+    }
+  ]
+}
