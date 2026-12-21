@@ -103,6 +103,26 @@
       "cardAspect": "16/9",
       "preferStillHero": true,
       "deck": "Erik Carter 的书由 Book Ideas 出版，5 × 7.75 英寸，副标题是 A Graphic Design Dismantling in VII Acts。"
+    },
+    {
+      "id": "framer-chatgpt-codex-plugin",
+      "category": "ai",
+      "title": "Framer 插件进入 ChatGPT 和 Codex：在对话里建站、改页面并发布，改动仍留在可编辑的 Framer 项目里",
+      "author": "Framer",
+      "tweetId": "2133974001601130939",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "可以新建落地页、按 brief 改首页、用项目里的组件搭页面、更新 CMS；发布前能在对话里看实时预览，需要精修时打开同一项目的 Framer 画布。不消耗 Framer Agent credits。"
+    },
+    {
+      "id": "openai-intelligent-ui",
+      "category": "ai",
+      "title": "OpenAI Intelligent UI：ChatGPT 用 Markdown、JSX 和 JavaScript 为每条回答生成界面",
+      "author": "OpenAI",
+      "tweetId": "2133972228052074998",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "模型用低层组件拼出图表、对比、可交互控件；组件默认样式承担大部分视觉决定，回答可以边生成边显示、边操作。"
     }
   ]
 }

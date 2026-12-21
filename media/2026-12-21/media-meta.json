@@ -108,6 +108,30 @@
       ],
       "poster": null,
       "video": null
+    },
+    "2133974001601130939": {
+      "cover": "framer-chatgpt-01-canvas.jpg",
+      "images": [
+        "framer-chatgpt-01-canvas.jpg",
+        "framer-chatgpt-poster.jpg",
+        "framer-chatgpt-02-brief.jpg",
+        "framer-chatgpt-03-preview.jpg",
+        "framer-chatgpt-04-updated.jpg"
+      ],
+      "poster": "framer-chatgpt-poster.jpg",
+      "video": "framer-chatgpt-video.mp4"
+    },
+    "2133972228052074998": {
+      "cover": "openai-intelligent-ui-poster.jpg",
+      "images": [
+        "openai-intelligent-ui-poster.jpg",
+        "openai-intelligent-ui-01-diff.jpg",
+        "openai-intelligent-ui-02-recipe.jpg",
+        "openai-intelligent-ui-03-overlap.jpg",
+        "openai-intelligent-ui-04-rhythm.jpg"
+      ],
+      "poster": "openai-intelligent-ui-poster.jpg",
+      "video": "openai-intelligent-ui-video.mp4"
     }
   },
   "extras": {}
