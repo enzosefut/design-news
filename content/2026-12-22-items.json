@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-22",
+  "featured": "north-sea-jazz-50-dumbar",
+  "extras": {},
+  "items": [
+    {
+      "id": "north-sea-jazz-50-dumbar",
+      "category": "x",
+      "title": "North Sea Jazz 50：Studio Dumbar 在原有节日识别上加码，粗体字斜向拉出放射状条纹，一个词里从酸橙绿渐变到青色",
+      "author": "Studio Dumbar/DEPT",
+      "tweetId": "2135030331610681726",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "NORTH、SEA、JAZZ 在黑底上倾斜并拖出立体条纹；动效和定制声音一起做，画面的一次扫过像带动一声。",
+      "featured": true
+    },
+    {
+      "id": "dentally-form-brands",
+      "category": "x",
+      "title": "Dentally 识别：FORM Brands Studio 不用牙齿，把牙科口镜的圆折进一个流动的小写 d，再用诊所数据生成流动的渐变图案",
+      "author": "FORM Brands Studio",
+      "tweetId": "2135052554497302651",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "蓝色笔画随口镜的反光变粗变细。一个专门的视觉工具把诊所的数据汇总成独特的图形，效率和节省的时间本身成了画面。"
+    },
+    {
+      "id": "foundry-aeterna",
+      "category": "x",
+      "title": "Foundry Æterna：The Foundry Types 用略微外延的末端和 290 多个与字高齐平的图标，做一套不甘于当默认无衬线的新怪诞体",
+      "author": "The Foundry Types",
+      "tweetId": "2135098343315370395",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "大 x 字高、紧凑字距和封闭末端；a、c、g、s 的末端略向外延。图标按大写高度绘制，坐在基线上，方便直接排进正文。"
+    }
+  ]
+}
