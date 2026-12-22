@@ -33,6 +33,26 @@
       "cardAspect": "16/9",
       "preferStillHero": true,
       "deck": "大 x 字高、紧凑字距和封闭末端；a、c、g、s 的末端略向外延。图标按大写高度绘制，坐在基线上，方便直接排进正文。"
+    },
+    {
+      "id": "arego-html-css-canvas",
+      "category": "ai",
+      "title": "Arego 发布：图层是真实 HTML 和 CSS 的设计画布，本机 MCP 可让 agent 检查和修改",
+      "author": "Lasse",
+      "tweetId": "2135072821395042676",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "用 Rust 编写，不用 WebView，HTML 和 CSS 在 GPU 上渲染。本地使用免费，MCP 不限次数；云同步和实时协作已可用，远程 MCP 仍在计划中。"
+    },
+    {
+      "id": "framer-mcp-antigravity-marketplace",
+      "category": "ai",
+      "title": "Framer MCP 进入 Antigravity Marketplace：在 Antigravity 里创建、编辑和管理网站",
+      "author": "Framer",
+      "tweetId": "2135068718590005297",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "把已有的 Framer MCP 放进 Antigravity 市场。改动留在项目或分支里，检查并和 main 对比之后再发布。"
     }
   ]
 }
