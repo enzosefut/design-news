@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-23",
+  "featured": "luso-bulletproof",
+  "extras": {},
+  "items": [
+    {
+      "id": "luso-bulletproof",
+      "category": "x",
+      "title": "Luso 焕新：Bulletproof 让品牌旧形象 Pureza 坐进巨大的红色 1852，钴蓝、信号红和奶油色让 173 年的水品牌有了海报的劲",
+      "author": "Bulletproof",
+      "tweetId": "2135441988141117584",
+      "cardAspect": "1/1",
+      "preferStillHero": true,
+      "deck": "Pureza 被压进蓝色玻璃浮雕、蜡封和整箱包装。高挑的红色大写与流动的蓝色手写体交替出现，堆叠的箱子像一面拼贴墙。",
+      "featured": true
+    },
+    {
+      "id": "kettles-yard-70-dnco",
+      "category": "x",
+      "title": "Kettle's Yard 70 周年：DNCO 用圆点串起海报、打孔吊牌和橱窗贴纸，动态画面也让圆点慢慢漂移",
+      "author": "DNCO",
+      "tweetId": "2135507064579658097",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "淡紫配深蓝圆点，青绿配深绿大圆点。亮橙色吊牌上的圆孔直接打穿卡纸，用一根红绳串起来。"
+    },
+    {
+      "id": "a-sign-is-point-of-reference",
+      "category": "x",
+      "title": "《A Sign Is...》：Point of Reference Studio 用一大块黄色封面和黑白内页，为 12 篇日常标识文章排出节奏",
+      "author": "Point of Reference Studio",
+      "tweetId": "2135393009223221675",
+      "cardAspect": "1/1",
+      "preferStillHero": true,
+      "deck": "封面试过蓝色和红色，最后定为一大块黄色。内页只用黑、白、黄，安静的文字页和满版图像页交替出现。"
+    },
+    {
+      "id": "jespfur-iftangible-packaging",
+      "category": "x",
+      "title": "Jespfur《Iftangible》CD 与黑胶包装：nick 用测量线、角度刻度和拉开字距的小字，把唱片做成一份测量记录",
+      "author": "nick",
+      "tweetId": "2135204478832033945",
+      "cardAspect": "1/1",
+      "preferStillHero": true,
+      "deck": "灰绿色光盘上是细线画的角度刻度和放射线。黑胶白色圆心标签用十字坐标标出专辑名和曲目。"
+    },
+    {
+      "id": "julie-richoz-portfolio",
+      "category": "x",
+      "title": "Julie Richoz 作品集网站：Thomas Hervé Studio 把左侧三分之一留白，顶部只放名字和 Information",
+      "author": "Thomas Hervé Studio",
+      "tweetId": "2135430445894680992",
+      "cardAspect": "16/10",
+      "preferStillHero": true,
+      "deck": "左侧空白把作品照片推到右边。很小的作品名直接放在图片上方，没有边框和阴影。"
+    },
+    {
+      "id": "monster-hunter-wilds-concepts",
+      "category": "game",
+      "title": "Monster Hunter Wilds：Creative Uncut 新增 27 张概念图，包括盔甲、角色和怪物设定",
+      "author": "Creative Uncut",
+      "tweetId": "2135449284904677785",
+      "cardAspect": "16/10",
+      "preferStillHero": true,
+      "deck": "图库新增 27 张概念图。一套服装设定用四个视角画出红色鳞片头饰、成簇羽毛和末端泛彩虹光的半透明披风。"
+    }
+  ]
+}
