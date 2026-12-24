@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-24",
+  "featured": "pov-budapest-cmsupply",
+  "extras": {},
+  "items": [
+    {
+      "id": "pov-budapest-cmsupply",
+      "category": "x",
+      "title": "POV Budapest 第三届：CM.SUPPLY 把构成主义红橙叠成半透明层，用可变 Gravity 字体让品牌识别动起来",
+      "author": "CM.SUPPLY",
+      "tweetId": "2135873947228934354",
+      "cardAspect": "3/4",
+      "preferStillHero": true,
+      "deck": "红橙从一整块平底色变成互相叠压、透光的半透明层。Gravity 的可变轴随标题长短伸缩，把画面均匀填满。",
+      "featured": true
+    },
+    {
+      "id": "herd-wisconsin-dirigible",
+      "category": "x",
+      "title": "Herd Wisconsin：Dirigible Studio 用 788 个点拼出威斯康星地图，一个点代表一个人，再给五个点画上眼睛",
+      "author": "Dirigible Studio",
+      "tweetId": "2135779135486046704",
+      "cardAspect": "16/10",
+      "preferStillHero": true,
+      "deck": "地图以钴蓝为主，25 个点挑成珊瑚、薰衣草、黄和薄荷绿。网站图标重画成 115 个点，16 像素时减到 48 个点。"
+    },
+    {
+      "id": "editorial-new-locomotive",
+      "category": "x",
+      "title": "Editorial New 交互样张：Locomotive 为 Pangram Pangram 的窄身衬线体做网站，从巨型标题一路看到正文",
+      "author": "Locomotive",
+      "tweetId": "2135754756882628661",
+      "cardAspect": "16/10",
+      "preferStillHero": true,
+      "deck": "字母 a 按字重并排放大，背景铺着细网格。标题中间嵌进小照片，个别字母换成浅棕和灰紫。"
+    },
+    {
+      "id": "creative-uncut-vault-hd-art",
+      "category": "game",
+      "title": "Creative Uncut 高清图库：新增 69 张作品，来自 Marvel Rivals、灵魂轨迹、龙珠：超宇宙等五款游戏",
+      "author": "Creative Uncut",
+      "tweetId": "2135831452273324248",
+      "cardAspect": "3/4",
+      "preferStillHero": true,
+      "deck": "一次新增 69 张高清作品。附图有 Marvel Rivals 风格的黄风衣角色、灵魂轨迹的林克与重甲敌人，以及多臂持械的红皮肤角色。"
+    }
+  ]
+}
