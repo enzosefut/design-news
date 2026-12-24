@@ -43,6 +43,36 @@
       "cardAspect": "3/4",
       "preferStillHero": true,
       "deck": "一次新增 69 张高清作品。附图有 Marvel Rivals 风格的黄风衣角色、灵魂轨迹的林克与重甲敌人，以及多臂持械的红皮肤角色。"
+    },
+    {
+      "id": "ideogram-4-6-layerize",
+      "category": "ai",
+      "title": "Ideogram 4.6 Layerize：把平面设计稿拆成可编辑图层，文字可单独改写",
+      "author": "Ideogram",
+      "tweetId": "2135427900052475940",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "输入 1K 或 2K 平面图，输出分开的前景图层并补全背景；开启 editable_text 后，文字拆成匹配字体的 SVG 文字层。"
+    },
+    {
+      "id": "tastelab-ui-sketches",
+      "category": "ai",
+      "title": "tastelab 开源：coding agent 写代码前，先在浏览器里让你挑 UI 草图",
+      "author": "PostHog",
+      "tweetId": "2135350963888083363",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "本机 MCP server。agent 展示并排布局、文案选项或简短问题，你挑选、改文案、钉评论或自己画；点 Build this 后才在代码库里实现。"
+    },
+    {
+      "id": "ideogram-canvas",
+      "category": "ai",
+      "title": "Ideogram Canvas 发布：节点式画布串联生成模型，工作流可复用、可批量重跑",
+      "author": "Ideogram",
+      "tweetId": "2135828440565662108",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "在无限画布上连接文字、图像、3D 和视频模型，保存整条工作流后换输入重跑。不需要订阅，只按运行的模型付费。"
     }
   ]
 }
