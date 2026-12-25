@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-25",
+  "featured": "jurabein-studio-pistache",
+  "extras": {},
+  "items": [
+    {
+      "id": "jurabein-studio-pistache",
+      "category": "x",
+      "title": "Jurabein 圆筒包装：Studio Pistache 把织袜子的祖母画成黑白线稿，再用喜马偕尔邦的针织纹样裹住筒身",
+      "author": "Studio Pistache",
+      "tweetId": "2136185866934784086",
+      "cardAspect": "16/10",
+      "preferStillHero": true,
+      "deck": "黑白祖母坐在彩色拼贴中间，成为包装最安静的焦点。圆筒转一圈，蓝、紫、绿的针织纹样才看得完。",
+      "featured": true
+    },
+    {
+      "id": "faiz-ob-studio",
+      "category": "x",
+      "title": "FAIZ 识别 Signed：OB© Studio 用创始人的签名做成白色手写字标，横扫过正红底上的肖像",
+      "author": "OB© Studio",
+      "tweetId": "2136214200259076109",
+      "cardAspect": "4/3",
+      "preferStillHero": true,
+      "deck": "白色签名式 FAIZ 划过眼前，末端有一滴红墨往下淌。颜色收在 Signature Red、Jet Black 和 Pure White。"
+    },
+    {
+      "id": "parasite-eve-2-nomura",
+      "category": "game",
+      "title": "寄生前夜 2：Creative Uncut 放出野村哲也的角色图，包括 Aya Brea、Kyle Madigan 和一张圣诞插画",
+      "author": "Creative Uncut",
+      "tweetId": "2136083518648373341",
+      "cardAspect": "4/3",
+      "preferStillHero": true,
+      "deck": "圣诞插画里，戴鹿角的角色抱着玩偶，金发角色伸手去碰对方鼻尖上的红球。另有几张半身肖像。"
+    },
+    {
+      "id": "ffxiv-starlight-celebration",
+      "category": "game",
+      "title": "最终幻想 14 星芒节：Creative Uncut 分享晓月之终途的节日插画，雪林送礼和一页剪贴式的节日拼贴",
+      "author": "Creative Uncut",
+      "tweetId": "2136212821780119923",
+      "cardAspect": "16/10",
+      "preferStillHero": true,
+      "deck": "雪林里圣诞老人坐在礼物旁，兔耳角色靠着白鹿看书。另一张深绿底拼贴把礼物、雪人和窗边挥手的人贴成一页节日卡片。"
+    }
+  ]
+}
