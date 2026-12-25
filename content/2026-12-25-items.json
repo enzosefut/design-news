@@ -43,6 +43,26 @@
       "cardAspect": "16/10",
       "preferStillHero": true,
       "deck": "雪林里圣诞老人坐在礼物旁，兔耳角色靠着白鹿看书。另一张深绿底拼贴把礼物、雪人和窗边挥手的人贴成一页节日卡片。"
+    },
+    {
+      "id": "21st-agent-taste",
+      "category": "ai",
+      "title": "21st 改版：把喜欢的界面和理由存成项目 Taste，coding agent 设计前先读取",
+      "author": "21st",
+      "tweetId": "2135854198973681792",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "保存喜欢的 App 界面、落地页和组件并写明理由。Claude Code、Codex、Cursor 设计前读取这份 Taste，再把方案放到画布上对比。"
+    },
+    {
+      "id": "krea-mcp-cloud-gpu",
+      "category": "ai",
+      "title": "Krea MCP 给 agent 配云端 GPU：预装 Blender，在 Claude 或 ChatGPT 里建模并渲染 3D 场景",
+      "author": "Krea",
+      "tweetId": "2136133569693258170",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "agent 通过 Krea MCP 启动云端 GPU，在预装的 Blender 里写场景脚本、看草稿并反复修改后渲染。本机不用安装 Blender。"
     }
   ]
 }
