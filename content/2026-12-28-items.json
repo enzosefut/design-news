@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-28",
+  "featured": "piropo-oveja-remi",
+  "extras": {},
+  "items": [
+    {
+      "id": "piropo-oveja-remi",
+      "category": "x",
+      "title": "Piropo 辣酱包装：Oveja & Remi 把阿根廷俚语里的调情画成一张长着尖牙的嘴唇，嘴角挂着一滴酱",
+      "author": "Oveja & Remi",
+      "tweetId": "2136765714698514862",
+      "cardAspect": "16/10",
+      "preferStillHero": true,
+      "deck": "橙红标签上是大号黑色 PIROPO 和一张尖牙嘴唇。没有辣椒、火焰和骷髅，两瓶的嘴唇分别是黄色和粉色。",
+      "featured": true
+    },
+    {
+      "id": "oscar-health-buck",
+      "category": "x",
+      "title": "Oscar Health 识别：BUCK 让字母 O 离开小写手写字标，从一颗橙点长成占满页面的圆盘",
+      "author": "BUCK",
+      "tweetId": "2137242562872107407",
+      "cardAspect": "1/1",
+      "preferStillHero": true,
+      "deck": "奶油色小写字标落在深棕底上。O 可以是文具上的小橙点，也可以变成托特包上的大圆。"
+    },
+    {
+      "id": "spin-regular-practice",
+      "category": "x",
+      "title": "Spin 识别 Bubble Up：Regular Practice 把 Keep Rolling 和 Scrolling 竖着排进绿、粉、灰的圆角气泡",
+      "author": "Regular Practice",
+      "tweetId": "2137288385374916883",
+      "cardAspect": "1/1",
+      "preferStillHero": true,
+      "deck": "白色滑板上的字被圆角气泡托住。同一套气泡也用在街边海报和社交画面上。"
+    },
+    {
+      "id": "daechung-park-fnt",
+      "category": "x",
+      "title": "Daechung Park 识别：studio fnt 把黄色杯垫切成台阶和圆弧，用黑色像素块拼出一张老虎脸",
+      "author": "studio fnt",
+      "tweetId": "2136624686939414578",
+      "cardAspect": "1/1",
+      "preferStillHero": true,
+      "deck": "黄色杯垫上的黑色像素拼出老虎的眼睛和条纹。这套几何也延伸到店里的书法和天花。"
+    },
+    {
+      "id": "eurapco-mucho",
+      "category": "x",
+      "title": "Eurapco 识别：Mucho 围绕字母 E，让粉、橙、白的圆角横条在三张蓝底海报上每次叠法都不一样",
+      "author": "Mucho",
+      "tweetId": "2137272846913314998",
+      "cardAspect": "16/10",
+      "preferStillHero": true,
+      "deck": "蓝底海报上的圆角横条像被拆开的字母 E。三张海报的叠法不同，标语是 Exchange. Empower."
+    },
+    {
+      "id": "google-photos-recap-santo",
+      "category": "x",
+      "title": "Google Photos Recap 2026：Santo 让回顾卡片扇形排开，每张的颜色、字体和照片裁切都不一样",
+      "author": "Santo",
+      "tweetId": "2136655270994739342",
+      "cardAspect": "1/1",
+      "preferStillHero": true,
+      "deck": "中间一张用巨大的薄荷绿 2026 压在人物照片上。两侧卡片分别写着照片数量，系统靠 Frame 装置保持变化。"
+    },
+    {
+      "id": "burgez-auge-design",
+      "category": "x",
+      "title": "Burgez 识别：Auge Design 把金色箔字标 BURGEZ 压在皱起的黑纸上，旁边是衬线体 Adultz taste",
+      "author": "Auge Design",
+      "tweetId": "2136593686993805769",
+      "cardAspect": "1/1",
+      "preferStillHero": true,
+      "deck": "金色箔字标压在黑色皱纸上。同样的金色也用在包装纸和店招上。"
+    },
+    {
+      "id": "work-co-book-order",
+      "category": "x",
+      "title": "Work & Co 十二周年书：Order 在红布封面上放巨大的白色 W，配套运输袋也用同一套封面",
+      "author": "Order",
+      "tweetId": "2136605274676879528",
+      "cardAspect": "4/3",
+      "preferStillHero": true,
+      "deck": "将近 800 页的周年书，红封面配白色大 W。内页有钴蓝和黄色环衬。"
+    },
+    {
+      "id": "fire-emblem-engage-pikazo",
+      "category": "game",
+      "title": "火焰纹章 Engage：Creative Uncut 新增 27 张作品，包括 Mika Pikazo 的角色三视图和服装拆解",
+      "author": "Creative Uncut",
+      "tweetId": "2136930068253585495",
+      "cardAspect": "4/3",
+      "preferStillHero": true,
+      "deck": "青绿长发角色有正面、背面和半透明背面。另一张把护臂、腿甲和披风纹样拆开画在角色旁边。"
+    },
+    {
+      "id": "front-mission-2-suemi",
+      "category": "game",
+      "title": "前线任务 2：Creative Uncut 放出 Jun Suemi 的角色图，同一短发角色并排画了驾驶服和便装两套",
+      "author": "Creative Uncut",
+      "tweetId": "2136960257033429328",
+      "cardAspect": "4/3",
+      "preferStillHero": true,
+      "deck": "左边是带护肩和护膝的蓝色驾驶服，右边换成白色背心和牛仔裤。同组还有另外三位角色。"
+    }
+  ]
+}
