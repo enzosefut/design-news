@@ -103,6 +103,36 @@
       "cardAspect": "4/3",
       "preferStillHero": true,
       "deck": "左边是带护肩和护膝的蓝色驾驶服，右边换成白色背心和牛仔裤。同组还有另外三位角色。"
+    },
+    {
+      "id": "lunagraph-agent-design-canvas",
+      "category": "ai",
+      "title": "Lunagraph 发布：用真实 React 代码设计的画布，多个 agent 同时在画布、浏览器和代码之间工作",
+      "author": "Putri Karunia",
+      "tweetId": "2136545789417758729",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "Lunagraph 把聊天、画布、浏览器和代码放在一个项目里。agent 从代码库导入设计系统，在 React 画布上并排探索多个方向，再把设计实现回代码。"
+    },
+    {
+      "id": "arego-1-1-browser-remote-mcp",
+      "category": "ai",
+      "title": "Arego 1.1.0：浏览器版上线，Pro 增加远程 MCP，agent 在 Arego 关闭时也能改设计",
+      "author": "Lasse",
+      "tweetId": "2136572530626363615",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "Arego 1.1.0 可以在浏览器里设计。Pro 的远程 MCP 让 agent 在桌面应用关闭时也能改已同步的设计；agent 还能复制页面、比较主题，并检查对比度、间距和布局。"
+    },
+    {
+      "id": "sheet-open-source-agent-canvas",
+      "category": "ai",
+      "title": "Sheet：开源本地优先设计画布，agent 经本机 MCP 改 HTML/CSS，设计可用 Git 管版本",
+      "author": "Deepanshu Mishra",
+      "tweetId": "2137209393959637296",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "Sheet 是用 Rust 写的开源设计画布，图层是真实网页元素。人和 coding agent 通过本机 MCP 改同一份设计，设计文件可以和代码一起用 Git 管理。"
     }
   ]
 }
