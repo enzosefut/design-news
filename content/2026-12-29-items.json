@@ -83,6 +83,16 @@
       "cardAspect": "4/3",
       "preferStillHero": true,
       "deck": "伊弗利特长着弯角和爪。希瓦是偏青绿的人形，背后展开浅色羽翼。"
+    },
+    {
+      "id": "crystal-open-source-agentic-editor",
+      "category": "ai",
+      "title": "Crystal 开源：agent 与人共用原生设计画布，本机 MCP 免费且不限次数",
+      "author": "Filip Wnęk",
+      "tweetId": "2137573535669243945",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "Crystal 是开源的 agentic 设计编辑器。内置聊天可接入 40 个 agent，本机 MCP 免费且不限次数，设计以类似 JSX 的 .crystal 文本保存。"
     }
   ]
 }
