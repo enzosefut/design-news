@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-29",
+  "featured": "here-journal-pentagram",
+  "extras": {},
+  "items": [
+    {
+      "id": "here-journal-pentagram",
+      "category": "x",
+      "title": "H.E.R.E. Journal：Pentagram 把缩写竖着排在橙红布面书脊上，句点也留着，并用橙色布带缠住装订处",
+      "author": "Pentagram",
+      "tweetId": "2137590196128374867",
+      "cardAspect": "1/1",
+      "preferStillHero": true,
+      "deck": "橙红布面上，巨大的黑色 H.E.R.E. 竖着排开。标题字体 ilovit 取自上州纽约的招牌。",
+      "featured": true
+    },
+    {
+      "id": "obama-center-manual",
+      "category": "x",
+      "title": "奥巴马总统中心：Manual 在石墙上装青铜色立体字 MUSEUM，日常导视则用更安静的钉装字母",
+      "author": "Manual",
+      "tweetId": "2137567410269864141",
+      "cardAspect": "1/1",
+      "preferStillHero": true,
+      "deck": "石墙上的立体字能看到侧面切面。安静的导视和更有分量的房间名字分成两套。"
+    },
+    {
+      "id": "adapter-mono-rosetta",
+      "category": "x",
+      "title": "Rosetta Type 三款字体：Adapter Mono 把墨槽画到能直接看见，Nova Caps 和 Butik 分别走向石刻大写和强对比展示体",
+      "author": "Rosetta Type",
+      "tweetId": "2137605665686171875",
+      "cardAspect": "1/1",
+      "preferStillHero": true,
+      "deck": "黑底样张上并排放着等宽字、描边椭圆和紫色标注线。三款字体都保留拉丁、西里尔和希腊文。"
+    },
+    {
+      "id": "racquet-seaport-dorado",
+      "category": "x",
+      "title": "Seaport Racquet Club：Lucas Dorado 画了一座亮在泛光灯下的紫色夜场，远处是曼哈顿夜景",
+      "author": "Lucas Dorado",
+      "tweetId": "2137681813632102852",
+      "cardAspect": "4/5",
+      "preferStillHero": true,
+      "deck": "球场右下角写着 NIGHT SESSION 2:00 AM。另一张九宫格把波普肖像和 RACQUET HOUSE 排在一起。"
+    },
+    {
+      "id": "tekla-packaging-goods",
+      "category": "x",
+      "title": "Tekla 包装：Goods 把厚重的白色床品盒换成有褶皱、像布一样的 Paptic 信封",
+      "author": "Goods",
+      "tweetId": "2137636212521197572",
+      "cardAspect": "1/1",
+      "preferStillHero": true,
+      "deck": "三只白色信封并排站着，黑色 TEKLA 字标印在偏下的位置。表面褶皱让外包装接近里面的织物。"
+    },
+    {
+      "id": "hibrido-contra-studio",
+      "category": "x",
+      "title": "Híbrido 网站：Contra Studio 让巨大的黑色字标穿过一张黄昏画面，黑字在画面里变成电光蓝",
+      "author": "Contra Studio",
+      "tweetId": "2137400030050894116",
+      "cardAspect": "16/10",
+      "preferStillHero": true,
+      "deck": "H 的横画断开成模板切口。字标下方是一行点阵字 THIS IS TOGETHERNESS。"
+    },
+    {
+      "id": "drakengard-3-cent-fujisaka",
+      "category": "game",
+      "title": "龙背上的骑兵 3：Creative Uncut 放出藤坂公彦的 Cent 角色设计，设定页并排画了正背面、武器和项链",
+      "author": "Creative Uncut",
+      "tweetId": "2137653556383777020",
+      "cardAspect": "4/3",
+      "preferStillHero": true,
+      "deck": "完成稿里，黑发角色敞着黑外套，一手举起弯刃大剑。设定页拆开了弯刃、护具和项链。"
+    },
+    {
+      "id": "ffxi-avatars-creative-uncut",
+      "category": "game",
+      "title": "最终幻想 XI：Creative Uncut 放出伊弗利特等召唤兽设定，红褐色兽形旁边留着头部结构草图",
+      "author": "Creative Uncut",
+      "tweetId": "2137609528502038817",
+      "cardAspect": "4/3",
+      "preferStillHero": true,
+      "deck": "伊弗利特长着弯角和爪。希瓦是偏青绿的人形，背后展开浅色羽翼。"
+    }
+  ]
+}
