@@ -102,6 +102,18 @@
       ],
       "poster": null,
       "video": null
+    },
+    "2137850716891013527": {
+      "cover": "fil-preview.jpg",
+      "images": ["fil-preview.jpg"],
+      "poster": null,
+      "video": null
+    },
+    "2137905928234029294": {
+      "cover": "bleed-design.webp",
+      "images": ["bleed-design.webp", "bleed-photo.webp", "bleed-shaders.webp", "bleed-code.webp", "bleed-facts.jpg"],
+      "poster": null,
+      "video": null
     }
   },
   "extras": {}
