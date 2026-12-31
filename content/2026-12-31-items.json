@@ -83,6 +83,15 @@
       "cardAspect": "3/4",
       "preferStillHero": true,
       "deck": "黑红色身体上伸出尖刺。另一张拆开正面、侧面和局部，还有一张站在浅色树干之间。"
+    },
+    {
+      "id": "blooddesign-shared-agent-canvas",
+      "category": "ai",
+      "title": "blooddesign：人和 coding agent 共用开源设计画布，MCP 接入，可从代码生成设计系统",
+      "author": "maciejrosiek",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "blooddesign 是开源设计画布。人和 Claude Code、Codex、Cursor 改同一批图层，agent 经 MCP 接入，也可以从 React 和 Tailwind 代码生成设计系统。"
     }
   ]
 }
