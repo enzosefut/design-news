@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-31",
+  "featured": "usdc-mother-design",
+  "extras": {},
+  "items": [
+    {
+      "id": "usdc-mother-design",
+      "category": "x",
+      "title": "USDC：Mother Design 用纸币上的扭索纹重做识别，华丽的 5 像从雕版里取出来",
+      "author": "Mother Design",
+      "tweetId": "2138315476300345739",
+      "cardAspect": "1/1",
+      "preferStillHero": true,
+      "deck": "标志仍保留美元符号两侧的括号。色彩取出纸币上的绿，以及黑光下才看见的防伪色。",
+      "featured": true
+    },
+    {
+      "id": "heaven-superior-type",
+      "category": "x",
+      "title": "Heaven：Petr Kucera 把吹胀的气球压进盒子，圆曲线贴上直边，Heaven 09 连 i 上的点也是平的",
+      "author": "Petr Kucera",
+      "tweetId": "2138359666732327365",
+      "cardAspect": "3/4",
+      "preferStillHero": true,
+      "deck": "四套静态家族从偏圆的 01 走到偏方的 09。SuperVariable 可以在软和方之间滑动。"
+    },
+    {
+      "id": "maison-batard-ongarato",
+      "category": "x",
+      "title": "Maison Bâtard：Studio Ongarato 让红色手写 Le Club 斜压在黑色店名上，铜牌则换成克制的大写",
+      "author": "Studio Ongarato",
+      "tweetId": "2138421006381486459",
+      "cardAspect": "3/4",
+      "preferStillHero": true,
+      "deck": "概念叫 Les Contraires，把讲究和一点淘气放在一起。门牌中间夹着一行细小的地址斜体。"
+    },
+    {
+      "id": "tempo-studio-dumbar",
+      "category": "x",
+      "title": "Tempo：Studio Dumbar/DEPT 用定制软件把字母拉到很宽，细线折返成像速度留下的轨迹",
+      "author": "Studio Dumbar/DEPT",
+      "tweetId": "2138291274687877426",
+      "cardAspect": "1/1",
+      "preferStillHero": true,
+      "deck": "字标和一个单独的 T 保持稳定。帆布袋上的白线从一点放射出去。"
+    },
+    {
+      "id": "aman-singh-ui-widgets",
+      "category": "x",
+      "title": "Aman Singh 的界面组件：浅灰底上的白色圆角控件，几乎只用洋红做强调，短片里会切换状态",
+      "author": "Aman Singh",
+      "tweetId": "2138394561487765860",
+      "cardAspect": "4/3",
+      "preferStillHero": true,
+      "deck": "日期条、湖边路线、波形播放器和桑拿进度弧排在一起。按钮会从 Skip a stone 变成 Five times。"
+    },
+    {
+      "id": "fft-yoshida-character-art",
+      "category": "game",
+      "title": "最终幻想战略版：Creative Uncut 放出吉田明彦的角色设定，Argath、Bestrald、Marcel 和 Orran 各有一套服装层次",
+      "author": "Creative Uncut",
+      "tweetId": "2138398474810880292",
+      "cardAspect": "3/4",
+      "preferStillHero": true,
+      "deck": "Argath 的长靴用绑带交叉。Marcel 的红袍滚着金色火焰纹，Orran 的黄色短披肩系在胸前。"
+    },
+    {
+      "id": "tekken-tag-2-junny",
+      "category": "game",
+      "title": "铁拳 TT2：Creative Uncut 放出 Junny 的角色设定，风间准、三岛一八、King II 和 Kuma II 并排",
+      "author": "Creative Uncut",
+      "tweetId": "2138088933775065185",
+      "cardAspect": "3/4",
+      "preferStillHero": true,
+      "deck": "风间准的黑围巾向后扬起。King II 的豹纹披风展开，Kuma II 脚边散着奖杯和碎片。"
+    },
+    {
+      "id": "ffxvi-ifrit-takahashi",
+      "category": "game",
+      "title": "最终幻想 XVI：Creative Uncut 放出高桥和久的伊弗利特设定，火焰从背后拉成很长的翼",
+      "author": "Creative Uncut",
+      "tweetId": "2138436222083379558",
+      "cardAspect": "3/4",
+      "preferStillHero": true,
+      "deck": "黑红色身体上伸出尖刺。另一张拆开正面、侧面和局部，还有一张站在浅色树干之间。"
+    }
+  ]
+}
