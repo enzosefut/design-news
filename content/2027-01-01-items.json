@@ -1,0 +1,98 @@
+{
+  "date": "2027-01-01",
+  "featured": "eyebeam-mother-design",
+  "extras": {},
+  "items": [
+    {
+      "id": "eyebeam-mother-design",
+      "category": "x",
+      "title": "Eyebeam：Mother Design 把几何字标拉成信号线，旋转后在转角扣成可以框住内容的边框",
+      "author": "Mother Design",
+      "tweetId": "2138497495198261410",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "E 和 B 的横画被拉长。Eyebeam Sans 会在人文结构和方块结构之间随机替换。",
+      "featured": true
+    },
+    {
+      "id": "norrebro-teater-bureau-borsche",
+      "category": "x",
+      "title": "Nørrebro Teater：Bureau Borsche 沿用 1932 年的拱形招牌，白色波浪图形铺到入口地面",
+      "author": "Bureau Borsche",
+      "tweetId": "2138785280962523408",
+      "cardAspect": "1/1",
+      "preferStillHero": true,
+      "deck": "拱形灯箱把 nørrebro 弯在入口上方。挂绳上的拱形字母首尾相接。"
+    },
+    {
+      "id": "tom-of-finland-porto-rocha",
+      "category": "x",
+      "title": "Tom of Finland Foundation：Porto Rocha 用铬金属 TOM 扣进圆环，青色日历封面压着黑色字标",
+      "author": "Porto Rocha",
+      "tweetId": "2138676774523269290",
+      "cardAspect": "1/1",
+      "preferStillHero": true,
+      "deck": "T 的横画伸出圆外，两端收成方头。皮纹名片用四颗铆钉固定。"
+    },
+    {
+      "id": "alt-picaro-ellen-jonsson",
+      "category": "x",
+      "title": "ALT Picaro：Ellen Jonsson 让小写 t 的底部向右弯，f 的末端保持平切",
+      "author": "Ellen Jonsson",
+      "tweetId": "2138723858131906913",
+      "cardAspect": "3/4",
+      "preferStillHero": true,
+      "deck": "参考旧幽灵招牌和早期 grotesk。带不同音符的 A 共用同一个宽骨架。"
+    },
+    {
+      "id": "workday-koto",
+      "category": "x",
+      "title": "Workday：Koto 保留橙色日出弧并重新画过，办公图标里有叠在纸上的纸杯蛋糕",
+      "author": "Koto",
+      "tweetId": "2138654566275068317",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "小写 workday 落在从蓝到桃色的天空渐变上。Issue: 2 用粗蓝字压在刊物底部。"
+    },
+    {
+      "id": "overlane-warehouse-dashboard",
+      "category": "x",
+      "title": "Overlane：Shamim 的仓储看板把等距仓库放进横握的手机，橙色只标出货车、路线和当前月台",
+      "author": "Shamim",
+      "tweetId": "2138617344880779353",
+      "cardAspect": "4/3",
+      "preferStillHero": true,
+      "deck": "货架和月台排在浅灰模型里。底部 Gate 3 被涂成橙色，右侧写着 86% full。"
+    },
+    {
+      "id": "gachiakuta-breakout-concept",
+      "category": "game",
+      "title": "GACHIAKUTA: BREAKOUT：官方放出角色转面设定，身高刻度旁拆出眼睛、面具、背包和靴子",
+      "author": "GACHIAKUTA: BREAKOUT Official",
+      "tweetId": "2138455105871794546",
+      "cardAspect": "16/9",
+      "preferStillHero": true,
+      "deck": "灰白头发的角色并排画出正面、侧面和背面。金发角色的长外套背面印着方形标志。"
+    },
+    {
+      "id": "xmen-vs-street-fighter-bengus",
+      "category": "game",
+      "title": "X-Men vs. Street Fighter：Creative Uncut 放出 Bengus 的角色画，春丽、Storm、Zangief 和 Cyclops 并排",
+      "author": "Creative Uncut",
+      "tweetId": "2138775961415929995",
+      "cardAspect": "3/4",
+      "preferStillHero": true,
+      "deck": "春丽双手抱在脑后。Storm 的浅蓝头发向上扬起，Cyclops 的红色目镜两端垂下细带。"
+    },
+    {
+      "id": "fantasian-character-designs",
+      "category": "game",
+      "title": "Fantasian：Creative Uncut 放出角色设定，白发老人一侧是金属义肢，Queen Cynthana 旁边拆出武器和鞋履",
+      "author": "Creative Uncut",
+      "tweetId": "2138758225759727890",
+      "cardAspect": "3/4",
+      "preferStillHero": true,
+      "deck": "Regent Garland 的白色双排扣外套配金色流苏肩章。Ez 的腰间挂着一排绿色小瓶。"
+    }
+  ]
+}
