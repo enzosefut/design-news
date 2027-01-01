@@ -1,0 +1,111 @@
+{
+  "tweets": {
+    "2128531372390170748": {
+      "cover": "2128531372390170748-photo-0.jpg",
+      "images": [
+        "2128531372390170748-photo-0.jpg",
+        "2128531372390170748-photo-1.jpg",
+        "2128531372390170748-photo-2.jpg"
+      ],
+      "poster": null,
+      "video": null
+    },
+    "2128622016928338431": {
+      "cover": "2128622016928338431-photo-0.jpg",
+      "images": [
+        "2128622016928338431-photo-0.jpg",
+        "2128622016928338431-photo-1.jpg",
+        "2128622016928338431-photo-2.jpg"
+      ],
+      "poster": null,
+      "video": null
+    },
+    "2128506458086289832": {
+      "cover": "2128506458086289832-photo-0.jpg",
+      "images": [
+        "2128506458086289832-photo-0.jpg",
+        "2128506458086289832-photo-1.jpg",
+        "2128506458086289832-photo-2.jpg"
+      ],
+      "poster": null,
+      "video": null
+    },
+    "2128576377108783148": {
+      "cover": "2128576377108783148-photo-0.jpg",
+      "images": [
+        "2128576377108783148-photo-0.jpg",
+        "2128576377108783148-photo-1.jpg",
+        "2128576377108783148-photo-2.jpg"
+      ],
+      "poster": null,
+      "video": null
+    },
+    "2128519796358545603": {
+      "cover": "2128519796358545603-photo-0.jpg",
+      "images": [
+        "2128519796358545603-photo-0.jpg",
+        "2128519796358545603-photo-1.jpg",
+        "2128519796358545603-photo-2.jpg",
+        "2128519796358545603-photo-3.jpg"
+      ],
+      "poster": null,
+      "video": null
+    },
+    "2128584174324031709": {
+      "cover": "2128584174324031709-poster.jpg",
+      "images": [],
+      "poster": "2128584174324031709-poster.jpg",
+      "video": null
+    },
+    "2128535581877801251": {
+      "cover": "2128535581877801251-photo-0.jpg",
+      "images": [
+        "2128535581877801251-photo-0.jpg"
+      ],
+      "poster": null,
+      "video": null
+    }
+  },
+  "extras": {
+    "bombas-hero": "extra-bombas-hero.png",
+    "bombas-off1": "extra-bombas-off1.png",
+    "bombas-off2": "extra-bombas-off2.png",
+    "bombas-off3": "extra-bombas-off3.jpg",
+    "bombas-off4": "extra-bombas-off4.png",
+    "bombas-off5": "extra-bombas-off5.png",
+    "bombas-off6": "extra-bombas-off6.jpg",
+    "bombas-off7": "extra-bombas-off7.jpg",
+    "recchiuti-hero": "extra-recchiuti-hero.jpg",
+    "recchiuti-off1": "extra-recchiuti-off1.jpg",
+    "recchiuti-off2": "extra-recchiuti-off2.png",
+    "recchiuti-off3": "extra-recchiuti-off3.jpg",
+    "recchiuti-off4": "extra-recchiuti-off4.jpg",
+    "recchiuti-off5": "extra-recchiuti-off5.jpg",
+    "recchiuti-off6": "extra-recchiuti-off6.gif",
+    "recchiuti-off7": "extra-recchiuti-off7.jpg",
+    "ruhrtriennale-hero": "extra-ruhrtriennale-hero.png",
+    "ruhrtriennale-off2": "extra-ruhrtriennale-off2.png",
+    "ruhrtriennale-off4": "extra-ruhrtriennale-off4.png",
+    "ruhrtriennale-off6": "extra-ruhrtriennale-off6.png",
+    "arizona-specimen-2-hero": "extra-arizona-specimen-2-hero.jpg",
+    "central-avenue-next-hero": "extra-central-avenue-next-hero.png",
+    "central-avenue-next-off1": "extra-central-avenue-next-off1.jpg",
+    "central-avenue-next-off2": "extra-central-avenue-next-off2.jpg",
+    "central-avenue-next-off3": "extra-central-avenue-next-off3.jpg",
+    "central-avenue-next-off4": "extra-central-avenue-next-off4.jpg",
+    "central-avenue-next-off5": "extra-central-avenue-next-off5.webp",
+    "central-avenue-int0": "central-avenue-int0.jpg",
+    "tabbbb-hero": "extra-tabbbb-hero.webp",
+    "tabbbb-off1": "extra-tabbbb-off1.webp",
+    "tabbbb-off2": "extra-tabbbb-off2.webp",
+    "tabbbb-off3": "extra-tabbbb-off3.webp",
+    "tabbbb-off4": "extra-tabbbb-off4.webp",
+    "tabbbb-off5": "extra-tabbbb-off5.webp",
+    "tabbbb-off6": "extra-tabbbb-off6.webp",
+    "tabbbb-off7": "extra-tabbbb-off7.webp",
+    "framer-agent-comments-hero": "extra-framer-agent-comments-hero.jpg",
+    "framer-agent-comments-off2": "extra-framer-agent-comments-off2.png",
+    "framer-agent-comments-off3": "extra-framer-agent-comments-off3.jpg",
+    "framer-agent-comments-off4": "extra-framer-agent-comments-off4.jpg"
+  }
+}

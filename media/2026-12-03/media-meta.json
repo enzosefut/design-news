@@ -1,0 +1,129 @@
+{
+  "tweets": {
+    "2127987289263616133": {
+      "cover": "2127987289263616133-photo-0.jpg",
+      "images": [
+        "2127987289263616133-photo-0.jpg",
+        "2127987289263616133-photo-1.jpg",
+        "2127987289263616133-photo-2.jpg"
+      ],
+      "poster": null,
+      "video": null
+    },
+    "2128213546487980069": {
+      "cover": "2128213546487980069-photo-0.jpg",
+      "images": [
+        "2128213546487980069-photo-0.jpg",
+        "2128213546487980069-photo-1.jpg",
+        "2128213546487980069-photo-2.jpg"
+      ],
+      "poster": null,
+      "video": null
+    },
+    "2128198949857042827": {
+      "cover": "2128198949857042827-photo-0.jpg",
+      "images": [
+        "2128198949857042827-photo-0.jpg",
+        "2128198949857042827-photo-1.jpg",
+        "2128198949857042827-photo-2.jpg"
+      ],
+      "poster": null,
+      "video": null
+    },
+    "2128145623384019262": {
+      "cover": "2128145623384019262-photo-0.jpg",
+      "images": [
+        "2128145623384019262-photo-0.jpg",
+        "2128145623384019262-photo-1.jpg",
+        "2128145623384019262-photo-2.jpg"
+      ],
+      "poster": null,
+      "video": null
+    },
+    "2128001861013643432": {
+      "cover": "2128001861013643432-photo-0.jpg",
+      "images": [
+        "2128001861013643432-photo-0.jpg",
+        "2128001861013643432-photo-1.jpg",
+        "2128001861013643432-photo-2.jpg"
+      ],
+      "poster": null,
+      "video": null
+    },
+    "2128185173363880165": {
+      "cover": "2128185173363880165-photo-0.jpg",
+      "images": [
+        "2128185173363880165-photo-0.jpg",
+        "2128185173363880165-photo-1.jpg",
+        "2128185173363880165-photo-2.jpg"
+      ],
+      "poster": null,
+      "video": null
+    },
+    "2128259683119190500": {
+      "cover": "2128259683119190500-photo-0.jpg",
+      "images": [
+        "2128259683119190500-photo-0.jpg",
+        "2128259683119190500-photo-1.jpg",
+        "2128259683119190500-photo-2.jpg"
+      ],
+      "poster": null,
+      "video": null
+    },
+    "2128099860029259904": {
+      "cover": "2128099860029259904-poster.jpg",
+      "images": [],
+      "poster": "2128099860029259904-poster.jpg",
+      "video": null
+    }
+  },
+  "extras": {
+    "sphere-hero": "extra-sphere-hero.jpg",
+    "sphere-off1": "extra-sphere-off1.png",
+    "sphere-off2": "extra-sphere-off2.jpg",
+    "sphere-off4": "extra-sphere-off4.png",
+    "sphere-off5": "extra-sphere-off5.png",
+    "sphere-off6": "extra-sphere-off6.jpg",
+    "sphere-off7": "extra-sphere-off7.jpg",
+    "macba-hero": "extra-macba-hero.webp",
+    "macba-off1": "extra-macba-off1.webp",
+    "macba-off2": "extra-macba-off2.webp",
+    "macba-off3": "extra-macba-off3.webp",
+    "macba-off4": "extra-macba-off4.webp",
+    "macba-off5": "extra-macba-off5.webp",
+    "macba-off7": "extra-macba-off7.webp",
+    "bimmi-hero": "extra-bimmi-hero.jpg",
+    "bimmi-off1": "extra-bimmi-off1.jpg",
+    "bimmi-off2": "extra-bimmi-off2.jpg",
+    "bimmi-off3": "extra-bimmi-off3.jpg",
+    "bimmi-off4": "extra-bimmi-off4.jpg",
+    "bimmi-off5": "extra-bimmi-off5.jpg",
+    "bimmi-off6": "extra-bimmi-off6.jpg",
+    "bimmi-off7": "extra-bimmi-off7.jpg",
+    "smart-insulin-pen-hero": "extra-smart-insulin-pen-hero.jpg",
+    "smart-insulin-pen-off1": "extra-smart-insulin-pen-off1.jpg",
+    "smart-insulin-pen-off2": "extra-smart-insulin-pen-off2.jpg",
+    "smart-insulin-pen-off3": "extra-smart-insulin-pen-off3.jpg",
+    "smart-insulin-pen-off4": "extra-smart-insulin-pen-off4.jpg",
+    "smart-insulin-pen-off5": "extra-smart-insulin-pen-off5.jpg",
+    "smart-insulin-pen-off6": "extra-smart-insulin-pen-off6.jpg",
+    "smart-insulin-pen-off7": "extra-smart-insulin-pen-off7.jpg",
+    "flamengo-hero": "extra-flamengo-hero.png",
+    "flamengo-off2": "extra-flamengo-off2.png",
+    "flamengo-off3": "extra-flamengo-off3.png",
+    "flamengo-off4": "extra-flamengo-off4.jpg",
+    "flamengo-off6": "extra-flamengo-off6.jpg",
+    "any-given-moment-hero": "extra-any-given-moment-hero.jpg",
+    "gestalt-hero": "extra-gestalt-hero.jpg",
+    "gestalt-off1": "extra-gestalt-off1.webp",
+    "gestalt-off2": "extra-gestalt-off2.webp",
+    "gestalt-off3": "extra-gestalt-off3.webp",
+    "gestalt-off4": "extra-gestalt-off4.webp",
+    "gestalt-off6": "extra-gestalt-off6.webp",
+    "gestalt-off7": "extra-gestalt-off7.webp",
+    "ming-image-02-design-layer-hero": "extra-ming-image-02-design-layer-hero.png",
+    "ming-image-02-design-layer-off1": "extra-ming-image-02-design-layer-off1.webp",
+    "ming-image-02-design-layer-off2": "extra-ming-image-02-design-layer-off2.webp",
+    "ming-image-02-design-layer-off3": "extra-ming-image-02-design-layer-off3.webp"
+  }
+}

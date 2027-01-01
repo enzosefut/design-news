@@ -1,0 +1,73 @@
+{
+  "tweets": {
+    "2130160624407908649": {
+      "cover": "2130160624407908649-photo-0.jpg",
+      "images": [
+        "2130160624407908649-photo-0.jpg",
+        "2130160624407908649-photo-1.jpg",
+        "2130160624407908649-photo-2.jpg"
+      ],
+      "poster": null,
+      "video": null
+    },
+    "2130299615606161917": {
+      "cover": "2130299615606161917-video-thumb.jpg",
+      "images": [
+        "2130299615606161917-video-thumb.jpg"
+      ],
+      "poster": "2130299615606161917-video-thumb.jpg",
+      "video": null
+    },
+    "2130319351613993138": {
+      "cover": "2130319351613993138-photo-0.jpg",
+      "images": [
+        "2130319351613993138-photo-0.jpg",
+        "2130319351613993138-photo-1.jpg",
+        "2130319351613993138-photo-2.jpg"
+      ],
+      "poster": null,
+      "video": null
+    },
+    "2130343365132616012": {
+      "cover": "2130343365132616012-photo-0.jpg",
+      "images": [
+        "2130343365132616012-photo-0.jpg",
+        "2130343365132616012-photo-1.jpg",
+        "2130343365132616012-photo-2.jpg"
+      ],
+      "poster": null,
+      "video": null
+    },
+    "2130403516841595259": {
+      "cover": "2130403516841595259-photo-0.jpg",
+      "images": [
+        "2130403516841595259-photo-0.jpg",
+        "2130403516841595259-photo-1.jpg",
+        "2130403516841595259-photo-2.jpg"
+      ],
+      "poster": null,
+      "video": null
+    },
+    "2130404448833085563": {
+      "cover": "2130404448833085563-photo-0.jpg",
+      "images": [
+        "2130404448833085563-photo-0.jpg"
+      ],
+      "poster": null,
+      "video": null
+    },
+    "2130432065048867309": {
+      "cover": "2130432065048867309-photo-0.jpg",
+      "images": [
+        "2130432065048867309-photo-0.jpg",
+        "2130432065048867309-photo-1.jpg",
+        "2130432065048867309-photo-2.jpg"
+      ],
+      "poster": null,
+      "video": null
+    }
+  },
+  "extras": {
+    "canva-cora-newsroom": "canva-cora-newsroom.png"
+  }
+}
